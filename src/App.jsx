@@ -14,12 +14,13 @@ import Size from './size.jsx';
 import DigitalClock from './DigitalClock.jsx';
 import Comp1 from './Comp/Comp1.jsx';
 import UseRefer from './UseRefer.jsx';
+import Stopwatch from './Stopwatch.jsx';
 function App() {
   
-
+  
   return( 
     <>
-    <UseRefer/>
+    <Stopwatch/>
    
     </>
   );
